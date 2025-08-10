@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+.env/
+.venv/
+
+# Archivos de configuración local
+*.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de logs
+*.log
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de pruebas/coverage
+.coverage
+htmlcov/
+
+# Archivos generados por IDEs
+.vscode/
+.idea/
+
+# Archivos de paquetes
+*.egg-info/
+dist/
+build/
